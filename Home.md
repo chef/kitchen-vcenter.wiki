@@ -1,3 +1,9 @@
 Welcome to the kitchen-vcenter wiki!
 
-* Could not load 'vcenter' driver from load path.
+* [Could not load 'vcenter' driver from load path.][load_path_error]
+
+
+
+
+
+[load_path_error]: ./load_path_error
