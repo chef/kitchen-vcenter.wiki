@@ -26,7 +26,6 @@ default-centos-7     Vcenter  ChefZero     Inspec    Ssh        <Not Created>  <
 If you are using Windows you might have to run something like the following if you are injecting into the ChefDK.
 
 ```
-PS C:\Users\jj\chef\test> C:\opscode\chefdk\embedded\bin\bundle exec kitchen create
 PS C:\Users\jj\chef\test> bundle exec C:\opscode\chefdk\embedded\bin\kitchen list
 Instance             Driver   Provisioner  Verifier  Transport  Last Action    Last Error
 default-ubuntu-1604  Vcenter  ChefZero     Inspec    Ssh        <Not Created>  <None>
